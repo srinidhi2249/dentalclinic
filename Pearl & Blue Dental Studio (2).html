@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pearl & Blue Dental Studio</title>
+<meta name="claude:search" content="A blue and white website for a dental clinic. Visitors browse treatments, see how a first visit works, read common questions and open an appointment form.">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a2458;--blue:#1757d6;--sky:#dce8ff;--mist:#f3f7ff;--white:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(80px + env(safe-area-inset-top,0px))}
+*{box-sizing:border-box;margin:0}
+body{background:var(--white);color:var(--navy);font:16px/1.65 Manrope,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:#fff;z-index:10}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6.5vw,5rem);letter-spacing:-.02em}
+h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:32px}
+h3{font-size:1.4rem}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:auto;padding:0 24px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:#fff;border-bottom:1px solid var(--sky);z-index:9}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;height:76px}
+.logo{font:500 1.35rem Fraunces,Georgia,serif}
+.links{display:flex;gap:28px;align-items:center;font-weight:500}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:2px solid var(--blue);border-radius:99px;padding:12px 26px;font:700 .95rem Manrope,sans-serif;cursor:pointer;transition:background .25s}
+.btn:hover{background:var(--navy);border-color:var(--navy)}
+.ghost{background:none;color:var(--blue)}.ghost:hover{color:#fff}
+:focus-visible{outline:3px solid #6e9cff;outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:88px}
+.hero p{font-size:1.15rem;max-width:48ch;margin:24px 0 32px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}
+.arch{aspect-ratio:4/5;border-radius:999px 999px 24px 24px;background:var(--blue);display:grid;place-items:center;box-shadow:0 0 0 14px #fff,0 0 0 15px var(--blue);margin:15px}
+.arch svg{width:55%;fill:#fff}
+section{padding:88px 0;scroll-margin-top:0}
+.mist{background:var(--mist)}
+.row{display:grid;grid-template-columns:1fr 1.6fr auto;gap:24px;align-items:center;padding:28px 0;border-top:1px solid #b9cdf5}
+.row span{font-weight:700;color:var(--blue)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;counter-reset:s}
+.steps div{counter-increment:s;border-top:3px solid var(--blue);padding-top:20px}
+.steps div::before{content:counter(s);font:500 3rem Fraunces,serif;color:var(--blue)}
+.book{background:var(--navy);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+form{background:#fff;color:var(--navy);padding:32px;border-radius:24px;display:grid;gap:14px}
+label{font-weight:700;font-size:.9rem;display:grid;gap:6px}
+input,select{font:inherit;padding:12px;border:1px solid #9db8ee;border-radius:10px;background:#fff;color:var(--navy);width:100%}
+#msg{font-weight:700;color:var(--blue)}
+footer{padding:40px 0;font-size:.9rem}
+.pics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.pics figure{background:var(--sky);border-radius:20px;overflow:hidden}
+.pics svg{display:block;width:100%;height:auto}
+.pics figcaption{padding:14px 18px;font-weight:700}
+details{border-top:1px solid var(--sky);padding:18px 0}
+summary{font-weight:700;cursor:pointer}
+details p{padding-top:8px;max-width:65ch}
+@media(max-width:780px){.pics{grid-template-columns:1fr}.links a:not(.btn){display:none}.hero,.two,.steps,.row{grid-template-columns:1fr}.hero{padding-top:40px}.row{gap:8px}.arch{max-width:340px;width:90%;justify-self:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.btn,.row,.row h3,.steps div,.pics figure,.pics svg,summary,.links a{transition:transform .5s cubic-bezier(.22,1,.36,1),box-shadow .5s,background-color .35s,color .35s,border-color .35s}
+.links a:not(.btn):hover{color:var(--blue);transform:translateY(-2px)}
+.btn:hover{transform:translateY(-3px);box-shadow:0 12px 24px #1757d64d}
+.btn:active{transform:translateY(0) scale(.97)}
+.row:hover h3{transform:translateX(10px);color:var(--blue)}
+.steps div:hover{transform:translateY(-6px)}
+.pics figure:hover{transform:translateY(-8px);box-shadow:0 20px 36px #0a245826}
+.pics figure:hover svg{transform:scale(1.06)}
+summary:hover{color:var(--blue);transform:translateX(6px)}
+:root{interpolate-size:allow-keywords}
+details::details-content{height:0;overflow:hidden;transition:height .45s ease,content-visibility .45s allow-discrete}
+details[open]::details-content{height:auto}
+.arch svg{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-12px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after,details::details-content{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><nav class="wrap" aria-label="Main">
+<a class="logo" href="#top">Pearl & Blue</a>
+<div class="links"><a href="#treatments">Treatments</a><a href="#visit">Your visit</a><a href="#hours">Hours</a><a class="btn" href="#book">Book a visit</a></div>
+</nav></header>
+
+<main id="top">
+<div class="wrap hero">
+<div>
+<h1>Gentle dentistry for a confident smile</h1>
+<p>A calm, modern dental studio where every treatment is explained clearly and planned around your comfort.</p>
+<div class="actions"><a class="btn" href="#book">Book a visit</a><a class="btn ghost" href="#treatments">See treatments</a></div>
+</div>
+<div class="arch" aria-hidden="true"><svg viewBox="0 0 100 120"><path d="M28 6C10 6 3 21 6 38c2 12 9 18 11 32 3 24 6 44 15 44 10 0 7-37 18-37s8 37 18 37c9 0 12-20 15-44 2-14 9-20 11-32C97 21 90 6 72 6 62 6 58 13 50 13S38 6 28 6Z"/></svg></div>
+</div>
+
+<section class="mist" id="treatments"><div class="wrap">
+<h2>Care for every stage of your smile</h2>
+<div class="row"><h3>Check-up and cleaning</h3><p>A full examination, scaling and polishing, with simple advice for home care.</p><span>Prevention</span></div>
+<div class="row"><h3>Teeth whitening</h3><p>Supervised whitening, matched to your teeth and sensitivity.</p><span>Cosmetic</span></div>
+<div class="row"><h3>Dental implants</h3><p>A fixed replacement for missing teeth, planned after a detailed assessment.</p><span>Restorative</span></div>
+<div class="row"><h3>Braces and clear aligners</h3><p>Straighten teeth with a plan that fits your bite and daily routine.</p><span>Orthodontic</span></div>
+<div class="row"><h3>Root canal treatment</h3><p>Relieves infection and helps save your natural tooth.</p><span>Restorative</span></div>
+</div></section>
+
+<section id="visit"><div class="wrap">
+<h2>What happens on your first visit</h2>
+<div class="steps">
+<div><h3>Tell us what’s bothering you</h3><p>We listen first, including any worries about pain or past visits.</p></div>
+<div><h3>We examine your teeth</h3><p>Your dentist checks teeth and gums and takes X-rays only if needed.</p></div>
+<div><h3>You choose the plan</h3><p>You see your options and costs before any treatment begins.</p></div>
+</div>
+</div></section>
+
+<section class="mist" id="about"><div class="wrap two">
+<h2>A dental studio built around comfort</h2>
+<div><p>Many people put off seeing a dentist because they expect pain, hurry or surprise costs. We want your visit to feel different. We begin with a conversation, explain what we find in everyday words and agree on each step with you before we start.</p>
+<p style="margin-top:16px">If you feel nervous, tell us. We can go slowly, pause whenever you raise your hand and split longer treatment into shorter visits.</p></div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+<h2>Inside the studio</h2>
+<div class="pics">
+<figure><svg viewBox="0 0 300 220" role="img" aria-label="Illustration of a reception desk"><path fill="#1757d6" d="M40 120h220v70H40z"/><circle cx="150" cy="80" r="28" fill="#0a2458"/><path fill="#fff" d="M55 135h190v8H55z"/></svg><figcaption>Reception</figcaption></figure>
+<figure><svg viewBox="0 0 300 220" role="img" aria-label="Illustration of a dental chair"><path fill="#1757d6" d="M55 70l35-10 30 70h110v28H100z"/><path fill="#0a2458" d="M150 158h24v40h-24zM120 195h84v10h-84z"/><circle cx="225" cy="50" r="20" fill="#fff"/></svg><figcaption>Treatment room</figcaption></figure>
+<figure><svg viewBox="0 0 300 220" role="img" aria-label="Illustration of a smile"><path fill="#0a2458" d="M60 75q90 40 180 0-15 105-90 105T60 75z"/><path fill="#fff" d="M75 90q75 25 150 0l-6 22q-69 22-138 0z"/></svg><figcaption>Your smile</figcaption></figure>
+</div></div></section>
+
+<section class="mist" id="care"><div class="wrap two">
+<div><h2>Looking after your teeth at home</h2><p>Brush twice a day with a fluoride toothpaste and clean between your teeth daily. Keep sugary food and drinks for occasional treats, and see a dentist regularly, even when nothing hurts.</p></div>
+<div><h3>Questions patients ask</h3>
+<details><summary>How often should I have a check-up?</summary><p>It depends on your teeth and gums. Your dentist will suggest an interval after examining you.</p></details>
+<details><summary>Will treatment hurt?</summary><p>Local anaesthetic is used where needed. Tell your dentist if you feel discomfort at any point.</p></details>
+<details><summary>What should I bring?</summary><p>Bring a list of your medicines, any health conditions and earlier dental records or X-rays.</p></details>
+<details><summary>When should I seek urgent care?</summary><p>Call a dentist promptly for severe pain, swelling or a knocked-out tooth. Go to a hospital if swelling affects breathing or swallowing.</p></details>
+</div></div></section>
+
+<section class="book" id="book"><div class="wrap two">
+<div>
+<h2>Book your appointment</h2>
+<p>Pick a day and we’ll confirm a time with you.</p>
+<p id="hours" style="margin-top:32px"><strong>Opening hours</strong><br>Monday to Saturday, 9 am to 8 pm<br>Sunday by appointment</p>
+<p style="margin-top:20px"><strong>Visit us</strong><br>Your clinic address<br>Your phone number</p>
+</div>
+<div style="background:#fff;color:#0a2458;padding:32px;border-radius:24px;align-self:start">
+<h3>Appointment form</h3>
+<p style="margin:12px 0 24px">Share your details and preferred time. The form opens in a new tab.</p>
+<a class="btn" href="https://forms.gle/tAigsZ3cDaSMTuyX7" target="_blank" rel="noopener">Open appointment form</a>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap">© 2027 Pearl & Blue Dental Studio</div></footer>
+<script>
+if('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);e.target.style.opacity='';
+e.target.animate([{opacity:0,translate:'0 28px'},{opacity:1,translate:'0 0'}],{duration:800,easing:'cubic-bezier(.22,1,.36,1)'})}),{threshold:.1});
+document.querySelectorAll('section h2,.row,.steps>div,.pics figure,details').forEach(el=>{if(el.getBoundingClientRect().top>innerHeight){el.style.opacity=0;io.observe(el)}});
+}
+</script>
+</body>
+</html>
